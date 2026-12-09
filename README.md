@@ -3,7 +3,7 @@
 Code and per-run results for the paper
 
 > Tran Nguyen Tieu Phung, Tran Nguyen Thuy Linh, Lu Thanh Quy.
-> *How Much of the Lab-to-Field Gap in Plant Disease Recognition Is Background? A Leakage-Aware PlantVillage->PlantDoc Study of Background Replacement, Consistency Training and Foundation-Model Fine-Tuning.* Submitted to TAIMMA 2027.
+> *How Much of the Lab-to-Field Gap in Plant Disease Recognition Is Background? A Leakage-Aware PlantVillage-to-PlantDoc Study of Background Replacement, Consistency Training and Foundation-Model Fine-Tuning.* Submitted to TAIMMA 2027.
 
 Models are trained on 28 PlantVillage classes with leaf-grouped splits and evaluated zero-shot on PlantDoc leaf crops (452) and whole images (236). The code covers strong augmentation, CutMix, AugMix, MixStyle, background replacement with and without a consistency term, four backbones, frozen DINOv2/CLIP probes, ViT fine-tuning settings (incl. LP-FT) and few-shot fine-tuning, all with three seeds.
 
